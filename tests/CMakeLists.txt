@@ -13,7 +13,8 @@ project(KDBindings-Tests)
 
 # We use `SYSTEM` here, because we don't want to see warnings from doctest in clang-tidy.
 # See: https://www.reddit.com/r/cmake/comments/zhqq9f/comment/j34m17q/?utm_source=share&utm_medium=web2x&context=3
-include_directories(SYSTEM ./doctest)
+add_library(doctest INTERFACE)
+target_include_directories(doctest SYSTEM INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/doctest)
 
 add_subdirectory(binding)
 add_subdirectory(node)

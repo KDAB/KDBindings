@@ -15,6 +15,6 @@ project(
 )
 
 add_executable(${PROJECT_NAME} tst_gen_index_array.cpp tst_get_arity.cpp tst_utils_main.cpp)
-target_link_libraries(${PROJECT_NAME} KDAB::KDBindings)
+target_link_libraries(${PROJECT_NAME} KDAB::KDBindings doctest)
 
 add_test(${PROJECT_NAME} ${PROJECT_NAME})
