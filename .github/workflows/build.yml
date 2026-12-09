@@ -31,7 +31,7 @@ jobs:
         uses: aseprite/get-ninja@main
 
       - name: Make sure MSVC is found when Ninja generator is in use
-        uses: ilammy/msvc-dev-cmd@v1
+        uses: KDABLabs/msvc-dev-cmd-action@v3
         if: ${{ runner.os == 'Windows' }}
 
       - name: Configure project
