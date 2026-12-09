@@ -15,6 +15,6 @@ project(
 )
 
 add_executable(${PROJECT_NAME} tst_node.cpp)
-target_link_libraries(${PROJECT_NAME} KDAB::KDBindings)
+target_link_libraries(${PROJECT_NAME} KDAB::KDBindings doctest)
 
 add_test(${PROJECT_NAME} ${PROJECT_NAME})

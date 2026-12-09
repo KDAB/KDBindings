@@ -16,7 +16,7 @@ project(
 
 add_executable(${PROJECT_NAME} tst_signal.cpp)
 
-target_link_libraries(${PROJECT_NAME} KDAB::KDBindings)
+target_link_libraries(${PROJECT_NAME} KDAB::KDBindings doctest)
 
 # For some reason, CMake with gcc doesn't automatically include the pthread library
 # when using std::thread. This is a workaround for that.
